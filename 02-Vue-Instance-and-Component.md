@@ -34,7 +34,7 @@
 
   - In Vue.js, every component is simply a Vue instance. Components form a nested tree-like hierarchy that represents your application interface.
   - 재사용성이 올라가고 코드를 최소화 가능
-    <img src="./img/02components.png" width = "90%">
+    <img src="https://github.com/Arc1el/Vue.js/blob/master/img/02components.png?raw=true" width = "90%">
   - 인스턴스 생성시 기본적으로 root component로 생성
   - 컴포넌트 등록
     ```html
