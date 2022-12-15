@@ -5,7 +5,7 @@
 - 규칙(rules)
   - 상위 -> 하위 : 프롭스 (props)
   - 하위 -> 상위 : 이벤트 (event)
-    <a href="https://dzone.com/articles/how-do-components-interact-in-vue-and-what-is-vuex"><img src="./img/03components_rules.png"></a>
+    <a href="https://dzone.com/articles/how-do-components-interact-in-vue-and-what-is-vuex"><img src="https://user-images.githubusercontent.com/8403172/207836580-240c6bd3-328e-4afe-9759-e0d1cc03eb4c.png"></a>
 - 컴포넌트 통신방식이 필요한 이유
   - 특정 컴포넌트의 변화에 따라 다른 컴포넌트가 유기적으로 데이터를
     주고받았을때 데이터의 흐름을 예측하기 어려움 (MVC 패턴)
