@@ -1,5 +1,3 @@
-# Vue.js Starting Guide
-
 # Vue란 무엇인가?
 
 - <a href = "https://012.vuejs.org/guide/">Concepts Overview</a>
