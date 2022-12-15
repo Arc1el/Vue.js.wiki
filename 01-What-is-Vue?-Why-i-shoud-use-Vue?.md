@@ -2,7 +2,7 @@
 
 - <a href = "https://012.vuejs.org/guide/">Concepts Overview</a>
 
-  <img src="./img/01concepts.png" width = "90%">
+  <img src="https://github.com/Arc1el/Vue.js/blob/master/img/01concepts.png?raw=true" width = "90%">
 
 - MVVM패턴의 뷰모델 레이어에 해당하는 View 라이브러리
 - DOM Listenters, DataBindings 로 구성
